@@ -1,0 +1,11 @@
+normal_class,auc_roc,epochs,source_notebook,anomaly_score,evaluation_note
+0,0.8226,35,Q2/Q2.ipynb,latent MSE,stored original; reconstructions from final test batch only
+1,0.9560,35,Q2/Q2.ipynb,latent MSE,stored original; reconstructions from final test batch only
+2,0.5970,35,Q2/Q2.ipynb,latent MSE,stored original; reconstructions from final test batch only
+3,0.7257,35,Q2/Q2.ipynb,latent MSE,stored original; reconstructions from final test batch only
+4,0.7282,35,Q2/Q2.ipynb,latent MSE,stored original; reconstructions from final test batch only
+5,0.7872,35,Q2/Q2.ipynb,latent MSE,stored original; reconstructions from final test batch only
+6,0.6932,35,Q2/Q2.ipynb,latent MSE,stored original; reconstructions from final test batch only
+7,0.9304,35,Q2/Q2.ipynb,latent MSE,stored original; reconstructions from final test batch only
+8,0.5723,35,Q2/Q2.ipynb,latent MSE,stored original; reconstructions from final test batch only
+9,0.9336,35,Q2/Q2.ipynb,latent MSE,stored original; reconstructions from final test batch only

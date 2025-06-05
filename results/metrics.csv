@@ -1,0 +1,12 @@
+run_id,model,epochs,noise_dim,batch_normalization,real_label,generator_activation,discriminator_activation,inception_score,inception_std,fid,evaluation_note,source_notebooks
+dcgan_baseline_100ep,DCGAN,100,100,enabled,1.0,ReLU,LeakyReLU,6.3754,0.3230,43.7278,trained on train+test; FID uses training images,"Q1-p1,2/Q_p_1_2.ipynb"
+dcgan_reference_60ep,DCGAN,60,100,enabled,1.0,ReLU,LeakyReLU,6.1138,0.2150,48.3511,trained on train+test; FID uses training images,Q1_p3/Q1_p3_BatchNormalized.ipynb; Q1_p3/Q1_p3_NO_LableSmoothing.ipynb; Q1_p3/Q1_p3_NZ100.ipynb; Q1_p3/Q1_p3_ReLU_LeaklyReLU.ipynb
+dcgan_noise_64,DCGAN,60,64,enabled,1.0,ReLU,LeakyReLU,6.0499,0.1725,51.1313,trained on train+test; FID uses training images,Q1_p3/Q1_p3_NZ64.ipynb
+dcgan_noise_150,DCGAN,60,150,enabled,1.0,ReLU,LeakyReLU,5.9204,0.2025,50.3083,trained on train+test; FID uses training images,Q1_p3/Q1_p3_NZ150.ipynb
+dcgan_no_batchnorm,DCGAN,60,100,disabled,1.0,ReLU,LeakyReLU,3.8408,0.1099,85.7493,trained on train+test; FID uses training images,Q1_p3/Q1_p3_NO_BatchNormalized.ipynb
+dcgan_smoothing_08,DCGAN,60,100,enabled,0.8,ReLU,LeakyReLU,5.8675,0.2160,59.5751,trained on train+test; FID uses training images,Q1_p3/Q1_p3_LableSmoothing08.ipynb
+dcgan_smoothing_09,DCGAN,60,100,enabled,0.9,ReLU,LeakyReLU,6.2104,0.2938,49.2857,trained on train+test; FID uses training images,Q1_p3/Q1_p3_LableSmoothing09.ipynb
+dcgan_leakyrelu_tanh,DCGAN,60,100,enabled,1.0,LeakyReLU,Tanh,4.4917,0.1891,83.6337,trained on train+test; FID uses training images,Q1_p3/Q1_p3_LeaklyReLU_Tanh.ipynb
+dcgan_relu_relu,DCGAN,60,100,enabled,1.0,ReLU,ReLU,6.1094,0.2312,46.6067,trained on train+test; FID uses training images,Q1_p3/Q1_p3_ReLU_ReLU.ipynb
+cgan,CGAN,100,100,enabled,random 0.8-1.0,ReLU,LeakyReLU,,,,trained on train+test; no stored FID/IS,Q1-p4/Q1_p4.ipynb
+wgan_gp,WGAN_GP,60,100,enabled,,ReLU,LeakyReLU,5.8947,0.2662,69.0370,trained on train+test; FID real input was normalized then clipped; not directly comparable,Q1_p5/Q1_p5.ipynb
